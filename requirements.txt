@@ -1,0 +1,22 @@
+# Biblioteca principal do OpenCV
+opencv-python
+opencv-contrib-python
+
+# Processamento de imagens e arrays
+numpy==1.26.4
+
+# Utilitários para manipulação de imagens
+pillow==10.4.0
+matplotlib==3.9.2
+
+# Jupyter Notebook (opcional, caso use notebooks)
+jupyter==1.0.0
+
+# Scikit-learn para machine learning básico
+scikit-learn
+
+# Biblioteca para manipulação de datasets
+pandas==2.2.2
+
+# SciPy para funções científicas e filtros avançados
+scipy==1.14.0

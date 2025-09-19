@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:15        ''    # Imagem oficial do PostgreSQL versão 15
+    container_name: meu_banco     # Nome do container
+    restart: always               # Reinicia automaticamente se cair
+    environment:
+      POSTGRES_USER: usuario      # Usuário do banco
+      POSTGRES_PASSWORD: senha    # Senha do usuário
+      POSTGRES_DB: minha_base     # Nome do banco a ser criado
+    ports:
+      - "5432:5432"               # Porta do host:porta do container
+    volumes:
+      - db_data:/var/lib/postgresql/data  # Volume persistente
+
+volumes:
+  db_data:                        # Declaração do volume persistente
